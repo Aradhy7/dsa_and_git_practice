@@ -22,5 +22,4 @@ vector<int> digits ={1 ,2,3 };
         for (i=0 ; i<l ; i++)
         v.push_back(s[i]);
         // return v;
-        cout<<v;
     }
